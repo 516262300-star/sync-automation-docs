@@ -1,0 +1,4 @@
+interface:
+  display_name: "同步自动化文档"
+  short_description: "保持自动化代码和说明文档同步。"
+  default_prompt: "Use $sync-automation-docs 修改自动化脚本时，同步 README、Notion、GitHub 等相关说明。"
